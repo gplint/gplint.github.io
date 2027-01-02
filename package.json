@@ -34,7 +34,7 @@
     "@types/node": "^26.6.12",
     "glob": "^15.0.19",
     "nodemon": "^3.1.14",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "typescript": "~7.1.2"
   },
   "browserslist": {
